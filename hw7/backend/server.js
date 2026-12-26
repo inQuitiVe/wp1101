@@ -22,8 +22,6 @@ app.listen(port, () => {
 })
 
 require('dotenv').config({ path: './password.env' });
-console.log('##############################');
-console.log(process.env.MONGO_URL);
 
 
 mongoose.connect(process.env.MONGO_URL,{
@@ -34,10 +32,6 @@ mongoose.connect(process.env.MONGO_URL,{
   
 
 
-// mongoose.connect('mongodb+srv://ericchiu:ericchiu123@cluster0.smwju.mongodb.net/myFirstDatabase?retryWrites=true&w=majority', {
-//     useNewUrlParser: true,
-//     useUnifiedTopology: true,
-//   })
 
 
 // const saveUser = async (id, name) => {

@@ -165,7 +165,7 @@ function App() {
   const C  = () =>
             { SetCell([[0]]);
               Setdisplay(0);
-              SetPM(0);
+              SetPM(1);
               SetPMPos(0);
               SetMDPos(0);
               Setfloat(0);
